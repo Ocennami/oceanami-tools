@@ -65,7 +65,7 @@ function clean(text){
  else v+=c;
  }
  if(quoted||rows.length<2)fail('Use a header and at least one complete data row.');
- return [rows.map(r=>r.map(x=>'"'+x.replaceAll('"','""')+'"').join(',')).join('\r\n'),removed+' duplicates removed · '+(rows.length-1)+' rows kept.','clean.csv'];
+ return [rows.map(r=>r.map(x=>'"'+x.replaceAll('"','""')+'"').join(',')).join('\r\n'),'Duplicates removed · '+removed+' / '+(rows.length-1)+' rows kept.','clean.csv'];
 }
 async function run(){
  clearResult();const id=version;
