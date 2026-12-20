@@ -2,13 +2,13 @@
 
 Three small, free file utilities written in vanilla JavaScript. Files are processed in your browser. There are no accounts, tracking scripts or server uploads.
 
-**[Open the tools](https://rawcdn.githack.com/Ocennami/oceanami-tools/v1.0.0/index.html)** or download the repository as a ZIP, extract it and open index.html in a modern desktop browser. Try a sample first, then select your own file and download the result.
+**[Open the tools](https://rawcdn.githack.com/Ocennami/oceanami-tools/fce490614a70cc2bbc1d1b9399ab3fa61a12eda1/index.html)** or download the repository as a ZIP, extract it and open index.html in a modern desktop browser. Try a sample first, then select your own file and download the result.
 
 | Free utility | Example | Optional offline edition on Ko-fi |
 | --- | --- | --- |
-| [Shift SRT subtitles](https://rawcdn.githack.com/Ocennami/oceanami-tools/v1.0.0/index.html#subtitles) | Enter 12000 to delay all captions by 12 seconds. Use a negative offset to show them earlier. | [Subtitle Cleaner Pro](https://ko-fi.com/s/5ee0ec805b) also converts basic WebVTT and repairs overlaps. |
-| [Resize a JPEG, PNG or WebP](https://rawcdn.githack.com/Ocennami/oceanami-tools/v1.0.0/index.html#images) | Choose 800 px to fit a 1200 × 720 image into 800 × 480. | [Batch Image Toolkit](https://ko-fi.com/s/9a0f71d363) handles up to 50 images and exports a ZIP. |
-| [Remove duplicate CSV rows](https://rawcdn.githack.com/Ocennami/oceanami-tools/v1.0.0/index.html#tables) | Trim whitespace, keep the first row and compare complete records. | [Excel Cleaner](https://ko-fi.com/s/24551e5f99) is a separate tool for merging plain XLSX tables and matching keys. |
+| [Shift SRT subtitles](https://rawcdn.githack.com/Ocennami/oceanami-tools/fce490614a70cc2bbc1d1b9399ab3fa61a12eda1/index.html#subtitles) | Enter 12000 to delay all captions by 12 seconds. Use a negative offset to show them earlier. | [Subtitle Cleaner Pro](https://ko-fi.com/s/5ee0ec805b) also converts basic WebVTT and repairs overlaps. |
+| [Resize a JPEG, PNG or WebP](https://rawcdn.githack.com/Ocennami/oceanami-tools/fce490614a70cc2bbc1d1b9399ab3fa61a12eda1/index.html#images) | Choose 800 px to fit a 1200 × 720 image into 800 × 480. | [Batch Image Toolkit](https://ko-fi.com/s/9a0f71d363) handles up to 50 images and exports a ZIP. |
+| [Remove duplicate CSV rows](https://rawcdn.githack.com/Ocennami/oceanami-tools/fce490614a70cc2bbc1d1b9399ab3fa61a12eda1/index.html#tables) | Trim whitespace, keep the first row and compare complete records. | [Excel Cleaner](https://ko-fi.com/s/24551e5f99) is a separate tool for merging plain XLSX tables and matching keys. |
 
 ## Need a reusable CSV script? From US$15
 
